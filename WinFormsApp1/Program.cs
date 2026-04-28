@@ -1,0 +1,17 @@
+//Question 3
+using System;
+using System.Windows.Forms;
+
+namespace FavouriteLanguagesApp
+{
+    internal static class Program
+    {
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
